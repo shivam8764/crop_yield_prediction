@@ -1,0 +1,61 @@
+fips,om_pct,drainage_class,sand_pct,silt_pct,clay_pct,ph,cec,k_sat
+19001,4.68,Moderately well drained,13.7,59.8,26.5,6.98,19.2,1.02
+19003,4.31,Moderately well drained,21.9,61.3,16.9,6.95,26.8,1.84
+19005,5.18,Well drained,25.7,57.4,16.8,6.75,22.9,2.33
+19007,4.39,Moderately well drained,16.6,54.1,29.3,6.54,23.3,1.59
+19009,4.82,Well drained,24.9,50.6,24.5,6.77,31.7,1.56
+19011,4.01,Well drained,26.9,44.3,28.8,6.55,21.5,1.31
+19013,4.89,Moderately well drained,27.9,46.8,25.3,6.33,26.0,1.87
+19015,5.02,Well drained,23.8,50.1,26.1,6.63,26.4,2.18
+19017,3.63,Well drained,19.4,61.4,19.2,6.34,22.6,2.7
+19019,5.08,Moderately well drained,8.5,71.5,20.0,6.67,27.4,2.23
+17001,4.28,Well drained,19.2,61.6,19.2,6.94,23.8,1.03
+17007,3.25,Well drained,26.0,51.2,22.9,6.88,21.6,1.9
+17011,4.18,Somewhat poorly drained,19.5,55.7,24.7,6.34,23.2,1.57
+17019,4.09,Somewhat poorly drained,18.2,59.7,22.1,6.79,25.5,2.2
+17021,3.74,Moderately well drained,18.6,59.9,21.5,5.93,19.3,1.01
+17039,4.04,Somewhat poorly drained,14.8,65.5,19.7,7.12,23.0,2.24
+17041,3.24,Somewhat poorly drained,20.4,63.3,16.3,6.46,25.4,0.76
+17053,3.94,Well drained,17.2,69.4,13.3,6.63,22.3,1.94
+17057,3.81,Well drained,34.8,44.6,20.6,6.19,24.3,1.93
+17073,4.3,Moderately well drained,24.9,44.4,30.8,6.12,22.5,1.24
+18001,3.27,Well drained,11.0,63.2,25.8,6.51,18.5,1.19
+18005,4.0,Moderately well drained,38.0,22.5,39.5,6.77,21.0,0.52
+18007,3.66,Well drained,15.5,65.0,19.5,6.36,23.1,2.44
+18011,3.4,Moderately well drained,13.7,74.3,12.0,6.41,22.9,2.86
+18015,3.58,Moderately well drained,29.9,51.1,19.0,6.13,20.5,1.36
+18017,3.01,Well drained,28.7,54.7,16.6,6.97,23.7,1.71
+18023,3.48,Well drained,16.8,58.6,24.7,6.42,19.5,1.03
+18033,4.45,Moderately well drained,23.3,55.4,21.3,6.71,28.6,1.93
+18039,3.25,Moderately well drained,30.9,44.6,24.6,7.21,23.4,1.07
+18049,4.49,Well drained,35.8,43.3,20.9,6.45,29.1,1.14
+27013,3.66,Moderately well drained,27.1,53.2,19.6,6.6,23.0,2.0
+27015,4.25,Moderately well drained,27.2,63.1,9.7,6.58,21.9,1.07
+27019,3.67,Well drained,19.3,53.2,27.5,6.07,23.6,1.51
+27027,4.8,Moderately well drained,26.3,43.7,30.0,6.54,23.1,1.67
+27037,4.35,Moderately well drained,23.4,61.1,15.5,6.64,25.2,3.31
+27053,3.69,Somewhat poorly drained,19.7,67.1,13.2,6.36,24.5,2.52
+27063,3.76,Moderately well drained,16.8,74.1,9.1,6.53,20.5,1.48
+27079,4.87,Somewhat poorly drained,21.2,67.3,11.5,6.01,31.7,1.03
+27103,3.54,Moderately well drained,36.7,23.9,39.4,6.13,22.2,2.0
+27111,3.61,Well drained,20.0,53.3,26.7,6.77,22.3,1.72
+39003,2.18,Somewhat poorly drained,20.1,59.5,20.4,6.69,19.6,2.08
+39011,3.09,Somewhat poorly drained,24.8,52.9,22.3,6.6,20.5,1.99
+39023,2.94,Moderately well drained,38.7,29.8,31.4,6.75,20.1,1.13
+39033,3.16,Somewhat poorly drained,25.8,62.6,11.5,6.97,24.1,1.13
+39041,2.72,Moderately well drained,24.1,53.6,22.3,6.48,21.8,1.65
+39065,3.88,Somewhat poorly drained,5.0,74.4,20.6,6.67,24.7,1.58
+39083,1.95,Moderately well drained,24.6,43.0,32.4,5.99,23.5,1.6
+39109,2.37,Moderately well drained,19.3,50.9,29.8,6.83,26.7,2.51
+39125,3.26,Moderately well drained,36.0,39.4,24.6,6.93,22.0,1.84
+39147,3.59,Moderately well drained,12.6,60.7,26.7,6.52,26.9,2.25
+31001,3.89,Well drained,27.8,59.6,12.6,6.57,20.3,1.49
+31003,3.18,Somewhat excessively drained,16.4,67.7,15.9,6.61,19.1,1.4
+31011,2.99,Somewhat excessively drained,31.2,43.1,25.7,5.68,23.4,1.84
+31021,3.77,Somewhat excessively drained,5.5,76.1,18.5,6.84,18.9,2.69
+31025,3.02,Somewhat excessively drained,28.8,52.7,18.6,6.93,25.7,1.94
+31035,2.96,Somewhat excessively drained,15.1,63.8,21.1,6.54,23.6,2.4
+31053,2.16,Somewhat excessively drained,21.0,48.1,30.9,6.3,18.8,1.92
+31055,2.81,Well drained,32.6,40.2,27.1,6.94,23.9,3.2
+31077,2.68,Somewhat excessively drained,6.0,62.4,31.6,6.42,22.3,2.59
+31109,2.05,Somewhat excessively drained,9.2,73.6,17.2,6.78,22.6,1.97
